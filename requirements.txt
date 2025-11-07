@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+pydantic[email]     # Para validación de email
+passlib[bcrypt]     # Para encriptar contraseñas
+pytest              # Para ejecutar las pruebas
+httpx               # Para hacer peticiones HTTP en nuestras pruebas
